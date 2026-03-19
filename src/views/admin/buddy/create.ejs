@@ -1,0 +1,44 @@
+<%- include('../../partials/header') %>
+
+<h1>Thêm Thú cưng</h1>
+<form action="/admin/buddy/store" method="POST">
+    <div class="mb-3">
+        <label for="name" class="form-label">Tên thú cưng</label>
+        <input type="text" class="form-control" id="name" name="name" required>
+    </div>
+    <div class="mb-3">
+        <label for="category" class="form-label">Danh mục</label>
+        <select class="form-control" id="category" name="category" required>
+            <% categories.forEach(category => { %>
+                <option value="<%= category._id %>"><%= category.name %></option>
+            <% }) %>
+        </select>
+    </div>
+    <div class="mb-3">
+        <label for="age" class="form-label">Tuổi</label>
+        <input type="number" class="form-control" id="age" name="age" required>
+    </div>
+    <div class="mb-3">
+        <label for="gender" class="form-label">Giới tính</label>
+        <select class="form-control" id="gender" name="gender" required>
+            <option value="Đực">Đực</option>
+            <option value="Cái">Cái</option>
+        </select>
+    </div>
+    <div class="mb-3">
+        <label for="breed" class="form-label">Giống loài</label>
+        <input type="text" class="form-control" id="breed" name="breed" required>
+    </div>
+    <div class="mb-3">
+        <label for="image" class="form-label">Link hình ảnh</label>
+        <input type="text" class="form-control" id="image" name="image" placeholder="img" required>
+    </div>
+    <div class="mb-3">
+        <label for="description" class="form-label">Mô tả</label>
+        <textarea class="form-control" id="description" name="description" rows="3" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Lưu</button>
+    <a href="/admin/buddy/list" class="btn btn-secondary">Hủy</a>
+</form>
+
+<%- include('../../partials/footer') %>

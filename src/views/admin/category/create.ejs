@@ -1,0 +1,17 @@
+<%- include('../../partials/header') %>
+
+<h1>Thêm Danh mục</h1>
+<form action="/admin/category/store" method="POST">
+    <div class="mb-3">
+        <label for="name" class="form-label">Tên danh mục</label>
+        <input type="text" class="form-control" id="name" name="name" required>
+    </div>
+    <div class="mb-3">
+        <label for="description" class="form-label">Mô tả</label>
+        <textarea class="form-control" id="description" name="description" rows="3" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Lưu</button>
+    <a href="/admin/category/list" class="btn btn-secondary">Hủy</a>
+</form>
+
+<%- include('../../partials/footer') %>
