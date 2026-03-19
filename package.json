@@ -1,0 +1,37 @@
+{
+  "name": "pet_managenmentt",
+  "version": "1.0.0",
+  "description": "Pet Management System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "node": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "pet",
+    "management",
+    "express",
+    "mongoose",
+    "ejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "method-override": "^3.0.0",
+    "mongoose": "^9.3.0",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "nodemon": "^3.0.0",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1"
+  }
+}
